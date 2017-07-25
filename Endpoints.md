@@ -13,17 +13,15 @@ Response #
 ```
 {
     "code": 200,
-    "message": "success",
-    "data": {
-         "bucket_name": "my bucket name"
-    }
+    "response": "success",
+    "message": "{bucket-name} has been created."
 }
 ```
 or
 ```
 {
     "code": 201,
-    "message": "failed"
+    "response": "failed"
 }
 ```
 
@@ -33,7 +31,7 @@ Response #
 ```
 {
     "code": 200,
-    "message": "success",
+    "response": "success",
     "data": [
          "my bucket name 1",
          "my bucket name 2",
@@ -46,7 +44,7 @@ or
 ```
 {
     "code": 201,
-    "message": "failed"
+    "response": "failed"
 }
 ```
 
@@ -63,17 +61,15 @@ Response #
 ```
 {
     "code": 200,
-    "message": "success",
-    "data": {
-         "bucket_name": "my bucket name"
-    }
+    "response": "success",
+    "message": "{bucket-name} has been removed."
 }
 ```
 or
 ```
 {
     "code": 201,
-    "message": "failed"
+    "response": "failed"
 }
 ```
 
@@ -90,17 +86,15 @@ Response #
 ```
 {
     "code": 200,
-    "message": "success",
-    "data": {
-         "message": "bucket exists"
-    }
+    "response": "success",
+    "message": "{bucket-name} exists."
 }
 ```
 or
 ```
 {
     "code": 201,
-    "message": "failed"
+    "response": "failed"
 }
 ```
 
@@ -112,10 +106,11 @@ Response #
 ```
 {
     "code": 200,
-    "message": "success",
+    "response": "success",
+    "message": "{object-name} has been created."
     "data": {
-         "file_name": "my file name",
-         "file_url": "my file url"
+         "object_name": "{object_name}",
+         "object_url": "{object_url}"
     }
 }
 ```
@@ -123,7 +118,7 @@ or
 ```
 {
     "code": 201,
-    "message": "failed"
+    "response": "failed"
 }
 ```
 
