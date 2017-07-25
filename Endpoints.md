@@ -171,4 +171,4 @@ or
 
 **11. Get object** [ GET -> /api/v1/{bucket-name}/object/{object-name} ]
 
-# Response : Raw File Stream
+Response # Raw File Stream
