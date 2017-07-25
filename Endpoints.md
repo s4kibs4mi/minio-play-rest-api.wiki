@@ -64,7 +64,8 @@ Response #
 {
     "code": 200,
     "response": "success",
-    "message": "{bucket-name} has been removed."
+    "message": "{bucket-name} has been removed.",
+    "data": true
 }
 ```
 or
@@ -76,13 +77,6 @@ or
 ```
 
 **4. Check Bucket** [ GET -> /api/v1/bucket/check/{bucket-name} ]
-
-Request # application/json
-```
-{
-    "bucket_name": "my bucket name"
-}
-```
 
 Response #
 ```
