@@ -96,7 +96,8 @@ Response #
 {
     "code": 200,
     "response": "success",
-    "message": "{bucket-name} exists."
+    "message": "{bucket-name} exists.",
+    "data": true
 }
 ```
 or
