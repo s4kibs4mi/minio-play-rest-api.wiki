@@ -98,7 +98,7 @@ or
 }
 ```
 
-**5. Create Object** [ POST -> /api/v1/object/create ]
+**5. Create Object** [ POST -> /api/v1/{bucket-name}/object/create ]
 
 Request # File as multipart data
 
@@ -122,7 +122,7 @@ or
 }
 ```
 
-**6. List Objects** [ GET -> /api/v1/object/list ]
+**6. List Objects** [ GET -> /api/v1/{bucket-name}/object/list ]
 
 Response #
 ```
@@ -157,10 +157,10 @@ or
 }
 ```
 
-**7. Remove Object** [ DELETE -> /api/v1/object/remove ]
+**7. Remove Object** [ DELETE -> /api/v1/{bucket-name}/object/remove ]
 
 
-**8. Stats Object** [ GET -> /api/v1/object/stats/{object-name} ]
+**8. Stats Object** [ GET -> /api/v1/{bucket-name}/object/stats/{object-name} ]
 
 
 **9. List Incomplete upload objects** [ GET -> /api/v1/object/list/incomplete ]
@@ -169,5 +169,6 @@ or
 **10. Remove Incomplete upload objects** [ DELETE -> /api/v1/object/remove/incomplete ]
 
 
-**11. Get object** [ GET -> /api/v1/object/{object-name} ]
+**11. Get object** [ GET -> /api/v1/{bucket-name}/object/{object-name} ]
 
+# Response : Raw File Stream
