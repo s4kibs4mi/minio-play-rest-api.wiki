@@ -57,14 +57,7 @@ or
 }
 ```
 
-**3. Remove Bucket** [ DELETE -> /api/v1/bucket/remove ]
-
-Request # application/json
-```
-{
-    "bucket_name": "my bucket name"
-}
-```
+**3. Remove Bucket** [ DELETE -> /api/v1/bucket/remove/{bucket-name} ]
 
 Response #
 ```
