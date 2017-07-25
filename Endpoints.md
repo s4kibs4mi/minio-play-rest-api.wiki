@@ -205,6 +205,6 @@ or
 **10. Remove Incomplete upload objects** [ DELETE -> /api/v1/object/remove/incomplete ]
 
 
-**11. Get object** [ GET -> /api/v1/{bucket-name}/object/{object-name} ]
+**11. Get object** [ GET -> /api/v1/bucket/{bucket-name}/object/{object-name} ]
 
 Response # Raw File Stream
