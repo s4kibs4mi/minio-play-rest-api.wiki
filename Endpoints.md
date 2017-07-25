@@ -33,9 +33,18 @@ Response #
     "code": 200,
     "response": "success",
     "data": [
-         "my bucket name 1",
-         "my bucket name 2",
-         "my bucket name 3",
+         {
+             "bucket_name": "my bucket name 1",
+             "bucket_creation_date": 2132312312
+         },
+         {
+             "bucket_name": "my bucket name 2",
+             "bucket_creation_date": 2132312312
+         },
+         {
+             "bucket_name": "my bucket name 3",
+             "bucket_creation_date": 2132312312
+         }
          .....
     ]
 }
