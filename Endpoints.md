@@ -159,9 +159,48 @@ or
 
 **7. Remove Object** [ DELETE -> /api/v1/{bucket-name}/object/remove ]
 
+Request # application/json
+```
+{
+    "object_name": "my object name"
+}
+```
+
+Response #
+```
+{
+    "code": 200,
+    "response": "success",
+    "message": "{object-name} has been removed."
+}
+```
+or
+```
+{
+    "code": 201,
+    "response": "failed"
+}
+```
 
 **8. Stats Object** [ GET -> /api/v1/{bucket-name}/object/stats/{object-name} ]
 
+Response #
+```
+{
+    "code": 200,
+    "response": "success",
+    "data": {
+        "object_name": "{object_name}"
+    }
+}
+```
+or
+```
+{
+    "code": 201,
+    "response": "failed"
+}
+```
 
 **9. List Incomplete upload objects** [ GET -> /api/v1/object/list/incomplete ]
 
