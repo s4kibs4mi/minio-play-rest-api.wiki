@@ -2,6 +2,30 @@
 
 **1. Create Bucket** [ POST -> /api/v1/bucket/create ]
 
+Request # application/json
+```
+{
+    "bucket_name": "my bucket name"
+}
+```
+
+Response #
+```
+{
+    "code": 200,
+    "message": "success",
+    "data": {
+         "bucket_name": "my bucket name"
+    }
+}
+```
+or
+```
+{
+    "code": 201,
+    "message": "failed"
+}
+```
 
 **2. List Buckets** [ GET -> /api/v1/bucket/list ]
 
@@ -14,6 +38,26 @@
 
 **5. Create Object** [ POST -> /api/v1/object/create ]
 
+Request # File as multipart data
+
+Response #
+```
+{
+    "code": 200,
+    "message": "success",
+    "data": {
+         "file_name": "my file name",
+         "file_url": "my file url"
+    }
+}
+```
+or
+```
+{
+    "code": 201,
+    "message": "failed"
+}
+```
 
 **6. List Objects** [ GET -> /api/v1/object/list ]
 
