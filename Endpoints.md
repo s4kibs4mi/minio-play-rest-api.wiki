@@ -124,6 +124,38 @@ or
 
 **6. List Objects** [ GET -> /api/v1/object/list ]
 
+Response #
+```
+{
+    "code": 200,
+    "response": "success",
+    "data": [
+        {
+            "object_name": "{object_name_1}",
+            "object_size": "{1MB}",
+            "object_modified": "{object_modified_date}"
+        },
+        {
+            "object_name": "{object_name_1}",
+            "object_size": "{1MB}",
+            "object_modified": "{object_modified_date}"
+        },
+        {
+            "object_name": "{object_name_1}",
+            "object_size": "{1MB}",
+            "object_modified": "{object_modified_date}"
+        },
+        .......
+    ]
+}
+```
+or
+```
+{
+    "code": 201,
+    "response": "failed"
+}
+```
 
 **7. Remove Object** [ DELETE -> /api/v1/object/remove ]
 
