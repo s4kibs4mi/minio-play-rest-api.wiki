@@ -8,6 +8,7 @@ Request # application/json
     "bucket_name": "my bucket name"
 }
 ```
+Header : [ "user_hash": "user_hash_id", "access_token": "user_access_token" ]
 
 Response #
 ```
@@ -26,6 +27,8 @@ or
 ```
 
 **2. List Buckets** [ GET -> /api/v1/bucket/list ]
+
+Header : [ "user_hash": "user_hash_id", "access_token": "user_access_token" ]
 
 Response #
 ```
@@ -59,6 +62,8 @@ or
 
 **3. Remove Bucket** [ DELETE -> /api/v1/bucket/remove/{bucket-name} ]
 
+Header : [ "user_hash": "user_hash_id", "access_token": "user_access_token" ]
+
 Response #
 ```
 {
@@ -77,6 +82,8 @@ or
 ```
 
 **4. Check Bucket** [ GET -> /api/v1/bucket/check/{bucket-name} ]
+
+Header : [ "user_hash": "user_hash_id", "access_token": "user_access_token" ]
 
 Response #
 ```
@@ -99,6 +106,8 @@ or
 
 Request # File as multipart data
 
+Header : [ "user_hash": "user_hash_id", "access_token": "user_access_token" ]
+
 Response #
 ```
 {
@@ -120,6 +129,8 @@ or
 ```
 
 **6. List Objects** [ GET -> /api/v1/{bucket-name}/object/list ]
+
+Header : [ "user_hash": "user_hash_id", "access_token": "user_access_token" ]
 
 Response #
 ```
@@ -156,6 +167,8 @@ or
 
 **7. Remove Object** [ DELETE -> /api/v1/{bucket-name}/object/remove ]
 
+Header : [ "user_hash": "user_hash_id", "access_token": "user_access_token" ]
+
 Request # application/json
 ```
 {
@@ -180,6 +193,8 @@ or
 ```
 
 **8. Stats Object** [ GET -> /api/v1/{bucket-name}/object/stats/{object-name} ]
+
+Header : [ "user_hash": "user_hash_id", "access_token": "user_access_token" ]
 
 Response #
 ```
@@ -206,5 +221,7 @@ or
 
 
 **11. Get object** [ GET -> /api/v1/bucket/{bucket-name}/object/{object-name} ]
+
+Header : [ "user_hash": "user_hash_id", "access_token": "user_access_token" ]
 
 Response # Raw File Stream
