@@ -1,4 +1,4 @@
-Please do required changes in conf/application.conf file,
+Please do required changes in `conf/application.conf` file,
 
 ```
 db {
